@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Streaming Mini</title>
+    <!-- 
+      FIX: Corrected path to load CSS from the /static/ URL 
+      which is served by FastAPI
+    -->
+    <link rel="stylesheet" href="/static/styles/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 😎💘❤️‍🔥Music Streaming Mini</h1>
+            <p>Upload and play your MP3 files</p>
+        </header>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <h2>Upload a Song</h2>
+            <form id="uploadForm">
+                <input 
+                    type="file" 
+                    id="fileInput" 
+                    name="file" 
+                    accept=".mp3"
+                    required
+                >
+                <button type="submit" id="uploadBtn">Upload</button>
+            </form>
+            <div id="uploadStatus" class="status-message"></div>
+        </section>
+
+        <!-- Song List Section -->
+        <section class="song-list-section">
+            <h2>Your Music Library</h2>
+            <div id="songList" class="song-list">
+                <p class="loading">Loading songs...</p>
+            </div>
+        </section>
+
+        <!-- Audio Player Section -->
+        <section class="player-section">
+            <h2>Now Playing</h2>
+            <div id="nowPlaying" class="now-playing">
+                <p>No song selected</p>
+            </div>
+            <audio id="audioPlayer" controls></audio>
+        </section>
+    </div>
+
+    <!-- 
+      FIX: Corrected path to load JS from the /static/ URL
+      which is served by FastAPI
+    -->
+    <script src="/static/js/app.js" defer></script>
+</body>
+</html>
