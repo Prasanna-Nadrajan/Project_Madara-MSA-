@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Song - MusicStream</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>MusicStream</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="songs.html">Songs</a>
+            <a href="upload.html" class="active">Upload</a>
+            <button id="logout-btn" class_="btn btn-secondary">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Upload a New Song</h2>
+        
+        <form id="upload-form" class="form-container" style="max-width: 500px; margin: 2rem auto;">
+            <p>Upload an MP3 file (Max 25MB).</p>
+            <div class="form-group">
+                <label for="title">Title (Required)</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="form-group">
+                <label for="artist">Artist</label>
+                <input type="text" id="artist" name="artist">
+            </div>
+            <div class="form-group">
+                <label for="file">Song File (MP3)</label>
+                <input type="file" id="file" name="file" accept=".mp3,audio/mpeg" required>
+            </div>
+            
+            <button type="submit" class="btn" id="upload-button">Upload</button>
+            <p id="error-message" class="error-message"></p>
+            <p id="success-message" class="success-message"></p>
+        </form>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/upload.js"></script>
+</body>
+</html>

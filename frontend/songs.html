@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songs - MusicStream</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>MusicStream</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="songs.html" class.active">Songs</a>
+            <a href="upload.html">Upload</a>
+            <button id="logout-btn" class_="btn btn-secondary">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>All Songs</h2>
+
+        <div class="controls-bar">
+            <div class="form-group">
+                <label for="search" class="sr-only">Search</label>
+                <input type="search" id="search" placeholder="Search by title or artist...">
+            </div>
+            <div class="form-group">
+                <label for="sort" class="sr-only">Sort by</label>
+                <select id="sort">
+                    <option value="newest" selected>Sort by Newest</option>
+                    <option value="oldest">Sort by Oldest</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="song-list" id="song-list">
+            <p>Loading songs...</p>
+        </div>
+    </main>
+
+    <footer class="audio-player-container">
+        <div class="now-playing">
+            Now Playing: <span id="now-playing-title">---</span>
+        </div>
+        <audio id="audio-player" controls>
+            Your browser does not support the audio element.
+        </audio>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/songs.js"></script>
+</body>
+</html>

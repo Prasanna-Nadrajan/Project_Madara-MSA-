@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - MusicStream</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>MusicStream</h1>
+        <nav>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="songs.html">Songs</a>
+            <a href="upload.html">Upload</a>
+            <button id="logout-btn" class_="btn btn-secondary">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Welcome, <span id="user-email">...</span>!</h2>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Songs</h3>
+                <p id="total-songs">--</p>
+            </div>
+            <div class="stat-card">
+                <h3>My Uploads</h3>
+                <p id="my-uploads">--</p>
+            </div>
+        </div>
+
+        <h3>Quick Links</h3>
+        <div class="quick-links">
+            <a href="upload.html" class="btn">Upload a Song</a>
+            <a href="songs.html" class="btn">Listen to Songs</a>
+        </div>
+
+        <h3>Recent Uploads</h3>
+        <div class="song-list" id="recent-uploads-list">
+            <p>Loading...</p>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

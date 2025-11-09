@@ -1,0 +1,5 @@
+Flask;
+bcrypt;
+click;
+mysql-connector-python;
+werkzeug;
